@@ -5,4 +5,6 @@ on:
 jobs:
   health:
     uses: carmelsinaitabor/bot-hub/.github/workflows/reusable_health_5am.yml@main
+    with:
+      issue_search_title: ""
     secrets: inherit
