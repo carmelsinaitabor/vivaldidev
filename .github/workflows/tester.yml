@@ -1,0 +1,10 @@
+name: Tester
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+
+jobs:
+  tester:
+    uses: carmelsinaitabor/bot-hub/.github/workflows/reusable_tester.yml@main
+    secrets: inherit

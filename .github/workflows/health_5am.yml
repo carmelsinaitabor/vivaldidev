@@ -1,0 +1,8 @@
+name: Health 5AM
+on:
+  workflow_dispatch:
+
+jobs:
+  health:
+    uses: carmelsinaitabor/bot-hub/.github/workflows/reusable_health_5am.yml@main
+    secrets: inherit

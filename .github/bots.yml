@@ -1,0 +1,5 @@
+bots:
+  chief: { enabled: true }
+  coder: { enabled: false }
+  health_5am: { enabled: true }
+  tester: { enabled: true }
